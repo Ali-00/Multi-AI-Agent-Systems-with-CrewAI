@@ -6,7 +6,7 @@ This repository demonstrates how multiple specialized AI agents can collaborate,
 
 The projects cover different real-world applications of **agentic AI**, including research automation, customer support, outreach, financial analysis, and job application automation.
 
-> Inspired by concepts learned from the **DeepLearning.AI — Multi AI Agent Systems with CrewAI** course.
+> Inspired by concepts learned from the **DeepLearning.AI Multi AI Agent Systems with CrewAI** course.
 
 ---
 
