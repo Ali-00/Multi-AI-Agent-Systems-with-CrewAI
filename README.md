@@ -110,6 +110,9 @@ A multi-agent outreach workflow demonstrating how agents can use tools to automa
 ├── research_write_article.ipynb
 ├── customer_support.ipynb
 ├── tools_customer_outreach.ipynb
+├── collaboration_financial_analysis.ipynb
+├── job_application_crew.ipynb
+├── tasks_event_planning.ipynb
 ├── requirements.txt
 └── README.md
 ```
